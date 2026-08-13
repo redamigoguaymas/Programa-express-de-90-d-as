@@ -1,5 +1,6 @@
 import React from 'react';
-import logoImg from '../assets/images/logo_2.jpg';
+
+const logoImg = 'https://res.cloudinary.com/szpff8gk/image/upload/v1786575222/logo_2.jpg';
 
 interface IvipLogoProps {
   className?: string;

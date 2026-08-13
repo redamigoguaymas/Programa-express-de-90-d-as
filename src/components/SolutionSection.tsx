@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Award, CheckCircle2, ShieldCheck, Laptop, UserCheck, BookOpen, Clock, Sparkles } from 'lucide-react';
-import gonzaloImg from '../assets/images/imagen_gonzalo_lanpage.png';
+
+const gonzaloImg = 'https://res.cloudinary.com/szpff8gk/image/upload/v1786569262/imagen_gonzalo_lanpage.png';
 
 interface SolutionSectionProps {
   onOpenEnrollment: (plan?: 'express' | 'flexible') => void;
