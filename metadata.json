@@ -1,0 +1,6 @@
+{
+  "name": "Instituto Virtual Internacional del Pacífico - Programa Express 90 Días",
+  "description": "Página de ventas y conversión oficial del Programa Express 90 Días para obtención de Certificado de Preparatoria y Secundaria SEP del Instituto Virtual Internacional del Pacífico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family: 'Montserrat', sans-serif;
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0F172A;
+    color: #F8FAFC;
+    overflow-x: hidden;
+  }
+}
+
+/* Clean Minimalism Utility Classes */
+.hero-gradient {
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+}
+
+.accent-border {
+  border-left: 4px solid #F59E0B;
+}
+
+.accent-border-sky {
+  border-left: 4px solid #0284C7;
+}
+
+.accent-border-emerald {
+  border-left: 4px solid #10B981;
+}
+
+/* Institutional Custom Palette Classes */
+.bg-ivip-dark {
+  background-color: #0F172A;
+}
+
+.bg-ivip-navy {
+  background-color: #1E293B;
+}
+
+.bg-ivip-ocean {
+  background-color: #334155;
+}
+
+.bg-ivip-card-dark {
+  background-color: #1E293B;
+}
+
+.bg-ivip-light {
+  background-color: #FFFFFF;
+}
+
+.bg-ivip-ice {
+  background-color: #F8FAFC;
+}
+
+.text-ivip-navy {
+  color: #0F172A;
+}
+
+.text-ivip-cyan {
+  color: #0284C7;
+}
+
+.text-ivip-gold {
+  color: #F59E0B;
+}
+
+.border-ivip-cyan {
+  border-color: #0284C7;
+}
+
+/* Custom Pulsing and Glow Effects for Conversion */
+@keyframes pulse-subtle {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.02); opacity: 0.95; }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 3s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F59E0B;
+}
+
