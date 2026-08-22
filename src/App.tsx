@@ -9,7 +9,6 @@ import { FeaturesSection } from './components/FeaturesSection';
 import { HowItWorksSection } from './components/HowItWorksSection';
 import { TransformationSection } from './components/TransformationSection';
 import { TestimonialsSection } from './components/TestimonialsSection';
-import { BonusesSection } from './components/BonusesSection';
 import { GuaranteeSection } from './components/GuaranteeSection';
 import { PricingSection } from './components/PricingSection';
 import { UrgencySection } from './components/UrgencySection';
@@ -62,25 +61,22 @@ export default function App() {
         {/* 9. Testimonios Verificados (Slate/Navy) */}
         <TestimonialsSection onOpenEnrollment={handleOpenEnrollment} />
 
-        {/* 10. Bonos Exclusivos (Light) */}
-        <BonusesSection onOpenEnrollment={handleOpenEnrollment} />
-
-        {/* 11. Garantía Sin Riesgo (Emerald Accent Dark) */}
+        {/* 10. Garantía Sin Riesgo (Emerald Accent Dark) */}
         <GuaranteeSection onOpenEnrollment={handleOpenEnrollment} />
 
-        {/* 12. Precios e Inversión Quincenal (Dark) */}
+        {/* 11. Precios e Inversión Quincenal (Dark) */}
         <PricingSection onOpenEnrollment={handleOpenEnrollment} />
 
-        {/* 13. Urgencia y Escasez (Ocean Gradient) */}
+        {/* 12. Urgencia y Escasez (Ocean Gradient) */}
         <UrgencySection onOpenEnrollment={handleOpenEnrollment} />
 
-        {/* 14. Preguntas Frecuentes Accordion (Light) */}
+        {/* 13. Preguntas Frecuentes Accordion (Light) */}
         <FaqSection onOpenEnrollment={handleOpenEnrollment} />
 
-        {/* 15. Sobre el Creador Gonzalo Valdez Valdez (Dark Navy) */}
+        {/* 14. Sobre el Creador Gonzalo Valdez Valdez (Dark Navy) */}
         <CreatorSection onOpenEnrollment={handleOpenEnrollment} />
 
-        {/* 16. Llamado a la Acción Final (High-Conversion Dark Accent) */}
+        {/* 15. Llamado a la Acción Final (High-Conversion Dark Accent) */}
         <FinalCtaSection onOpenEnrollment={handleOpenEnrollment} />
       </main>
 

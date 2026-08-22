@@ -99,7 +99,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenEnrollment
 
               {/* Description */}
               <p className="text-xs sm:text-sm text-slate-200 leading-relaxed font-medium">
-                El programa completo en 90 días. Acceso a todo el contenido, asesoría académica, acompañamiento en trámites, bonos incluidos y el camino más rápido a tu certificado.
+                El programa completo en 90 días. Acceso a todo el contenido, asesoría académica, acompañamiento en trámites y el camino más rápido a tu certificado.
               </p>
 
               {/* Inclusions */}
@@ -119,10 +119,6 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenEnrollment
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
                   <span>Acompañamiento en trámites oficiales SEP</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span className="text-amber-300 font-bold">3 Bonos Exclusivos GRATIS ($5,750 valor)</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -185,10 +181,6 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenEnrollment
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
                   <span>Acompañamiento en trámites oficiales SEP</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span className="text-amber-300 font-bold">3 Bonos Exclusivos GRATIS ($5,750 valor)</span>
                 </li>
                 <li className="flex items-center gap-2">
                   <Check className="w-4 h-4 text-emerald-400 shrink-0" />
