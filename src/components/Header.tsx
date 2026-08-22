@@ -34,7 +34,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenEnrollment }) => {
   }, []);
 
   const openWhatsApp = () => {
-    window.open('https://w.app/yvpny8', '_blank', 'noopener,noreferrer');
+    window.open('https://wa.link/n4ix2g', '_blank', 'noopener,noreferrer');
   };
 
   return (
