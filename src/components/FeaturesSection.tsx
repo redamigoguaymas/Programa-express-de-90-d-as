@@ -1,6 +1,7 @@
 import React from 'react';
 import { Laptop, BookCheck, UserCheck, FileText, FastForward, LineChart, ShieldCheck, CheckCircle2, QrCode } from 'lucide-react';
-import sepCertImg from '../assets/images/sep_certificate_mockup_1786510036106.jpg';
+
+const sepCertImg = 'https://res.cloudinary.com/szpff8gk/image/upload/v1787880687/CERTI.png';
 
 interface FeaturesSectionProps {
   onOpenEnrollment: (plan?: 'express' | 'flexible') => void;
@@ -118,23 +119,24 @@ export const FeaturesSection: React.FC<FeaturesSectionProps> = ({ onOpenEnrollme
               </div>
 
               {/* Certificate Image Mockup */}
-              <div className="relative rounded-2xl overflow-hidden border border-slate-700 shadow-xl group">
-                <img
-                  src={sepCertImg}
-                  alt="Vista previa del Certificado Oficial SEP emitido por IVIP"
-                  className="w-full h-64 object-cover hover:scale-105 transition-transform duration-500"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />
-                <div className="absolute bottom-3 left-3 right-3 bg-slate-950/90 backdrop-blur-md p-3 rounded-xl border border-sky-800 flex items-center justify-between text-xs">
+              <div className="relative rounded-2xl overflow-hidden border border-slate-700 shadow-xl group bg-slate-950/90 flex flex-col">
+                <div className="w-full flex items-center justify-center p-3 bg-slate-950/60">
+                  <img
+                    src={sepCertImg}
+                    alt="Vista previa del Certificado Oficial SEP emitido por IVIP"
+                    className="w-full max-h-80 object-contain hover:scale-105 transition-transform duration-500 rounded-lg"
+                    referrerPolicy="no-referrer"
+                  />
+                </div>
+                <div className="p-3 bg-slate-950/90 border-t border-sky-900/60 flex items-center justify-between text-xs">
                   <div className="flex items-center gap-2">
-                    <QrCode className="w-5 h-5 text-sky-400" />
+                    <QrCode className="w-5 h-5 text-sky-400 shrink-0" />
                     <div>
                       <p className="font-bold text-white text-[11px]">Código QR Oficial SEP</p>
                       <p className="text-[9px] text-slate-400">Verificable en portal SEP nacional</p>
                     </div>
                   </div>
-                  <span className="text-[10px] font-bold text-emerald-400 bg-emerald-950 px-2 py-1 rounded border border-emerald-800">
+                  <span className="text-[10px] font-bold text-emerald-400 bg-emerald-950 px-2 py-1 rounded border border-emerald-800 shrink-0">
                     Validez Legal
                   </span>
                 </div>
